@@ -18,8 +18,8 @@
 - [Наш YouTube](https://www.youtube.com/avitotech)
 
 ## Разделы в репозитории — тестовые задания, разборы заданий прошлых наборов, и всё, что может пригодится для успешного отбора на стажировку!
-[Tech Internships](https://github.com/avito-tech/tech-internship/tree/main/Tech%20Internships) 
-[Data Science Internship/Bootcamp](https://github.com/avito-tech/avito-internships/tree/main/Data%20Science%20Internships)
+- [Tech Internships](https://github.com/avito-tech/tech-internship/tree/main/Tech%20Internships) 
+- [Data Science Internship/Bootcamp](https://github.com/avito-tech/avito-internships/tree/main/Data%20Science%20Internships)
 
 ## Полезные материалы
 - [Playbook Авито](https://gitverse.ru/avito.tech/playbook)
